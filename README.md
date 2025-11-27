@@ -8,7 +8,7 @@ I started learning to code in 2020 when I began my Bachelor’s degree in Inform
 
 *   🌍  I'm based in Conselheiro Lafaiete, Brazil.
 *   ✉️  You can contact me at [igorguilhermedev@gmail.com](mailto:igorguilhermedev@gmail.com)
-*   🧠  I'm currently learning Expo*
+*   🧠  I'm currently learning Expo
   <!--     🖥️  See my portfolio at [dsadsad](http://sdsadsadsad) -->
   
 <p align="left">
